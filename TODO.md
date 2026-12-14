@@ -17,10 +17,10 @@
 |---|---|
 | Étudiant 1 : RAKOTO-ZAFIMANANJAKA Ryan | |
 | Étudiant 1 : ETU004825 | |
-| Étudiant 1 : user Git | |
+| Étudiant 1 : gamaboyoff-sys | |
 | Étudiant 2 : RANDRIANJAKAFEHENONTSOA Aro Ny Aina Manda Faneva Anderson  | |
 | Étudiant 2 : ETU004972 | |
-| Étudiant 2 : user Git | |
+| Étudiant 2 : Faneva007 | |
 | SGBD choisi (MySQL ou PostgreSQL) MySQL | |
 | Lien du dépôt Git: https://github.com/gamaboyoff-sys/ETU004825-ETU004972.git/ | |
 | Date de dernière mise à jour | |
