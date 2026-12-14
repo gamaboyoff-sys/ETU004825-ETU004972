@@ -17,12 +17,21 @@
 |---|---|
 | Étudiant 1 : RAKOTO-ZAFIMANANJAKA Ryan | |
 | Étudiant 1 : ETU004825 | |
+<<<<<<< HEAD:TODO.md
 | Étudiant 1 : user Git | |
 | Étudiant 2 : RANDRIANJAKAFEHENONTSOA Aro Ny Aina Manda Faneva Anderson  | |
 | Étudiant 2 : ETU004972 | |
 | Étudiant 2 : user Git | |
 | SGBD choisi (MySQL ou PostgreSQL) MySQL | |
 | Lien du dépôt Git: https://github.com/gamaboyoff-sys/ETU004825-ETU004972.git/ | |
+=======
+| Étudiant 1 : ETU004825 | |
+| Étudiant 2 : RANDRIANJAKAFEHENONTSOA Aro Ny Aina Manda Faneva Anderson | |
+| Étudiant 2 : ETU004972 | |
+| Étudiant 2 : ETU004972 | |
+| SGBD choisi (MySQL ou PostgreSQL) | |
+| Lien du dépôt Git | |
+>>>>>>> 82e52699081f90055d3f12eea2d75628fa4765d2:TODO_TP_S3_Prepa_Examen_dec_2026.md
 | Date de dernière mise à jour | |
 
 ## Avancement global
