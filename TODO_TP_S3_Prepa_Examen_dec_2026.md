@@ -18,9 +18,9 @@
 | Étudiant 1 : RAKOTO-ZAFIMANANJAKA Ryan | |
 | Étudiant 1 : ETU004825 | |
 | Étudiant 1 : ETU004825 | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
+| Étudiant 2 : RANDRIANJAKAFEHENONTSOA Aro Ny Aina Manda Faneva Anderson | |
+| Étudiant 2 : ETU004972 | |
+| Étudiant 2 : ETU004972 | |
 | SGBD choisi (MySQL ou PostgreSQL) | |
 | Lien du dépôt Git | |
 | Date de dernière mise à jour | |
