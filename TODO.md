@@ -17,12 +17,12 @@
 |---|---|
 | Étudiant 1 : RAKOTO-ZAFIMANANJAKA Ryan | |
 | Étudiant 1 : ETU004825 | |
-| Étudiant 1 : ETU004825 | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
+| Étudiant 1 : user Git | |
+| Étudiant 2 : RANDRIANJAKAFEHENONTSOA Aro Ny Aina Manda Faneva Anderson  | |
+| Étudiant 2 : ETU004972 | |
 | Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
+| SGBD choisi (MySQL ou PostgreSQL) MySQL | |
+| Lien du dépôt Git: https://github.com/gamaboyoff-sys/ETU004825-ETU004972.git/ | |
 | Date de dernière mise à jour | |
 
 ## Avancement global
@@ -45,7 +45,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
 | [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
